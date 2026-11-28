@@ -1,179 +1,18 @@
 {
- "generated": "2026-11-28T13:58:43Z",
+ "generated": "2026-11-28T22:04:16Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
- "n_matches": 17,
+ "n_matches": 12,
  "matches": [
-  {
-   "commence": "2026-11-28T14:30:00Z",
-   "home": "1. FC Köln",
-   "away": "Elversberg",
-   "n_books": 23,
-   "h2h": {
-    "home": 1.96,
-    "draw": 3.7,
-    "away": 3.55
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.57,
-     "under": 2.29,
-     "n": 11
-    },
-    {
-     "point": 3.0,
-     "over": 2.07,
-     "under": 1.81,
-     "n": 3
-    },
-    {
-     "point": 3.5,
-     "over": 2.49,
-     "under": 1.55,
-     "n": 1
-    }
-   ]
-  },
-  {
-   "commence": "2026-11-28T14:30:00Z",
-   "home": "Hamburger SV",
-   "away": "Bayern Munich",
-   "n_books": 23,
-   "h2h": {
-    "home": 7.2,
-    "draw": 5.4,
-    "away": 1.36
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.41,
-     "under": 2.91,
-     "n": 3
-    },
-    {
-     "point": 3.25,
-     "over": 1.92,
-     "under": 1.99,
-     "n": 1
-    },
-    {
-     "point": 3.5,
-     "over": 2.02,
-     "under": 1.76,
-     "n": 11
-    }
-   ]
-  },
-  {
-   "commence": "2026-11-28T14:30:00Z",
-   "home": "SC Paderborn",
-   "away": "FC Schalke 04",
-   "n_books": 22,
-   "h2h": {
-    "home": 2.645,
-    "draw": 3.5,
-    "away": 2.525
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.625,
-     "under": 2.25,
-     "n": 12
-    },
-    {
-     "point": 2.75,
-     "over": 1.83,
-     "under": 2.065,
-     "n": 2
-    },
-    {
-     "point": 3.0,
-     "over": 2.05,
-     "under": 1.78,
-     "n": 1
-    }
-   ]
-  },
-  {
-   "commence": "2026-11-28T14:30:00Z",
-   "home": "FSV Mainz 05",
-   "away": "Union Berlin",
-   "n_books": 23,
-   "h2h": {
-    "home": 1.45,
-    "draw": 4.75,
-    "away": 6.2
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.55,
-     "under": 2.49,
-     "n": 3
-    },
-    {
-     "point": 3.0,
-     "over": 1.88,
-     "under": 2.03,
-     "n": 3
-    },
-    {
-     "point": 3.5,
-     "over": 2.25,
-     "under": 1.615,
-     "n": 10
-    }
-   ]
-  },
-  {
-   "commence": "2026-11-28T17:30:00Z",
-   "home": "VfB Stuttgart",
-   "away": "Eintracht Frankfurt",
-   "n_books": 23,
-   "h2h": {
-    "home": 1.79,
-    "draw": 4.4,
-    "away": 3.75
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.28,
-     "under": 3.63,
-     "n": 3
-    },
-    {
-     "point": 3.5,
-     "over": 1.7,
-     "under": 2.145,
-     "n": 10
-    },
-    {
-     "point": 3.75,
-     "over": 1.94,
-     "under": 1.96,
-     "n": 1
-    },
-    {
-     "point": 4.0,
-     "over": 2.09,
-     "under": 1.78,
-     "n": 1
-    }
-   ]
-  },
   {
    "commence": "2026-11-29T14:30:00Z",
    "home": "SC Freiburg",
    "away": "RB Leipzig",
    "n_books": 23,
    "h2h": {
-    "home": 2.68,
-    "draw": 3.8,
-    "away": 2.38
+    "home": 2.75,
+    "draw": 3.75,
+    "away": 2.36
    },
    "totals": [
     {
@@ -184,9 +23,9 @@
     },
     {
      "point": 3.0,
-     "over": 1.72,
-     "under": 2.11,
-     "n": 1
+     "over": 1.745,
+     "under": 2.13,
+     "n": 2
     },
     {
      "point": 3.25,
@@ -198,7 +37,7 @@
      "point": 3.5,
      "over": 2.12,
      "under": 1.7,
-     "n": 10
+     "n": 9
     }
    ]
   },
@@ -241,7 +80,7 @@
    "h2h": {
     "home": 2.12,
     "draw": 3.9,
-    "away": 3.08
+    "away": 3.05
    },
    "totals": [
     {
@@ -264,7 +103,7 @@
     },
     {
      "point": 3.5,
-     "over": 2.165,
+     "over": 2.175,
      "under": 1.675,
      "n": 10
     }
@@ -274,30 +113,42 @@
    "commence": "2026-12-04T19:30:00Z",
    "home": "Bayern Munich",
    "away": "SC Paderborn",
-   "n_books": 18,
+   "n_books": 19,
    "h2h": {
-    "home": 1.07,
-    "draw": 12.5,
-    "away": 21.16
+    "home": 1.17,
+    "draw": 8.5,
+    "away": 11.8
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.15,
-     "under": 4.75,
+     "over": 1.22,
+     "under": 4.0,
      "n": 1
     },
     {
-     "point": 4.25,
-     "over": 1.93,
-     "under": 1.88,
+     "point": 3.5,
+     "over": 1.62,
+     "under": 2.25,
+     "n": 9
+    },
+    {
+     "point": 3.75,
+     "over": 1.79,
+     "under": 2.04,
+     "n": 1
+    },
+    {
+     "point": 4.0,
+     "over": 2.03,
+     "under": 1.79,
      "n": 1
     },
     {
      "point": 4.5,
-     "over": 2.03,
-     "under": 1.75,
-     "n": 10
+     "over": 2.22,
+     "under": 1.56,
+     "n": 1
     }
    ]
   },
@@ -305,11 +156,11 @@
    "commence": "2026-12-05T14:30:00Z",
    "home": "Augsburg",
    "away": "1. FC Köln",
-   "n_books": 15,
+   "n_books": 16,
    "h2h": {
     "home": 2.1,
-    "draw": 3.78,
-    "away": 3.05
+    "draw": 3.7,
+    "away": 3.0
    },
    "totals": [
     {
@@ -328,7 +179,7 @@
      "point": 3.5,
      "over": 2.05,
      "under": 1.75,
-     "n": 8
+     "n": 9
     }
    ]
   },
@@ -336,11 +187,11 @@
    "commence": "2026-12-05T14:30:00Z",
    "home": "Bayer Leverkusen",
    "away": "Borussia Monchengladbach",
-   "n_books": 15,
+   "n_books": 16,
    "h2h": {
-    "home": 1.27,
+    "home": 1.265,
     "draw": 6.0,
-    "away": 8.41
+    "away": 8.205
    },
    "totals": [
     {
@@ -351,9 +202,9 @@
     },
     {
      "point": 3.5,
-     "over": 1.755,
+     "over": 1.76,
      "under": 2.05,
-     "n": 8
+     "n": 9
     },
     {
      "point": 3.75,
@@ -367,11 +218,11 @@
    "commence": "2026-12-05T14:30:00Z",
    "home": "RB Leipzig",
    "away": "FSV Mainz 05",
-   "n_books": 16,
+   "n_books": 17,
    "h2h": {
-    "home": 1.545,
-    "draw": 4.575,
-    "away": 4.85
+    "home": 1.55,
+    "draw": 4.6,
+    "away": 4.9
    },
    "totals": [
     {
@@ -382,9 +233,9 @@
     },
     {
      "point": 3.5,
-     "over": 1.81,
-     "under": 1.97,
-     "n": 9
+     "over": 1.815,
+     "under": 1.96,
+     "n": 10
     }
    ]
   },
@@ -392,18 +243,18 @@
    "commence": "2026-12-05T14:30:00Z",
    "home": "Union Berlin",
    "away": "Hamburger SV",
-   "n_books": 16,
+   "n_books": 17,
    "h2h": {
-    "home": 2.4,
-    "draw": 3.4,
+    "home": 2.5,
+    "draw": 3.47,
     "away": 2.7
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.71,
-     "under": 2.1,
-     "n": 9
+     "over": 1.73,
+     "under": 2.13,
+     "n": 10
     },
     {
      "point": 2.75,
@@ -417,10 +268,10 @@
    "commence": "2026-12-05T14:30:00Z",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
-   "n_books": 16,
+   "n_books": 17,
    "h2h": {
-    "home": 2.045,
-    "draw": 3.765,
+    "home": 2.05,
+    "draw": 3.8,
     "away": 3.15
    },
    "totals": [
@@ -438,9 +289,9 @@
     },
     {
      "point": 3.5,
-     "over": 2.16,
-     "under": 1.665,
-     "n": 8
+     "over": 2.15,
+     "under": 1.65,
+     "n": 9
     }
    ]
   },
@@ -448,11 +299,11 @@
    "commence": "2026-12-05T17:30:00Z",
    "home": "Eintracht Frankfurt",
    "away": "Werder Bremen",
-   "n_books": 15,
+   "n_books": 17,
    "h2h": {
-    "home": 2.02,
+    "home": 2.08,
     "draw": 3.85,
-    "away": 3.05
+    "away": 3.1
    },
    "totals": [
     {
@@ -469,9 +320,9 @@
     },
     {
      "point": 3.5,
-     "over": 2.1,
-     "under": 1.71,
-     "n": 7
+     "over": 2.06,
+     "under": 1.73,
+     "n": 9
     }
    ]
   },
@@ -479,23 +330,23 @@
    "commence": "2026-12-06T14:30:00Z",
    "home": "FC Schalke 04",
    "away": "Borussia Dortmund",
-   "n_books": 15,
+   "n_books": 16,
    "h2h": {
-    "home": 4.34,
-    "draw": 3.95,
-    "away": 1.68
+    "home": 4.525,
+    "draw": 3.965,
+    "away": 1.665
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.585,
-     "under": 2.34,
-     "n": 8
+     "over": 1.57,
+     "under": 2.33,
+     "n": 9
     },
     {
      "point": 3.0,
-     "over": 2.0,
-     "under": 1.85,
+     "over": 1.97,
+     "under": 1.87,
      "n": 1
     }
    ]
@@ -504,9 +355,9 @@
    "commence": "2026-12-06T16:30:00Z",
    "home": "Elversberg",
    "away": "VfB Stuttgart",
-   "n_books": 15,
+   "n_books": 16,
    "h2h": {
-    "home": 3.55,
+    "home": 3.575,
     "draw": 4.1,
     "away": 1.8
    },
@@ -520,8 +371,8 @@
     {
      "point": 3.5,
      "over": 1.83,
-     "under": 1.935,
-     "n": 8
+     "under": 1.93,
+     "n": 9
     }
    ]
   }
