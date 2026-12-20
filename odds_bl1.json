@@ -1,93 +1,31 @@
 {
- "generated": "2026-12-20T10:40:02Z",
+ "generated": "2026-12-20T19:09:38Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
- "n_matches": 12,
+ "n_matches": 10,
  "matches": [
-  {
-   "commence": "2026-12-20T14:30:00Z",
-   "home": "SC Freiburg",
-   "away": "VfB Stuttgart",
-   "n_books": 23,
-   "h2h": {
-    "home": 2.0,
-    "draw": 3.65,
-    "away": 3.58
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.6,
-     "under": 2.32,
-     "n": 5
-    },
-    {
-     "point": 3.0,
-     "over": 2.01,
-     "under": 1.88,
-     "n": 3
-    },
-    {
-     "point": 3.5,
-     "over": 2.375,
-     "under": 1.565,
-     "n": 6
-    }
-   ]
-  },
-  {
-   "commence": "2026-12-20T16:30:00Z",
-   "home": "Union Berlin",
-   "away": "TSG Hoffenheim",
-   "n_books": 23,
-   "h2h": {
-    "home": 3.95,
-    "draw": 4.2,
-    "away": 1.78
-   },
-   "totals": [
-    {
-     "point": 2.5,
-     "over": 1.405,
-     "under": 2.935,
-     "n": 2
-    },
-    {
-     "point": 3.25,
-     "over": 1.81,
-     "under": 2.13,
-     "n": 1
-    },
-    {
-     "point": 3.5,
-     "over": 2.05,
-     "under": 1.765,
-     "n": 12
-    }
-   ]
-  },
   {
    "commence": "2026-12-20T18:30:00Z",
    "home": "FC Schalke 04",
    "away": "Borussia Monchengladbach",
-   "n_books": 23,
+   "n_books": 18,
    "h2h": {
-    "home": 2.25,
-    "draw": 3.7,
-    "away": 2.95
+    "home": 1.545,
+    "draw": 3.65,
+    "away": 5.75
    },
    "totals": [
     {
-     "point": 2.5,
-     "over": 1.6,
-     "under": 2.32,
-     "n": 11
+     "point": 2.0,
+     "over": 1.88,
+     "under": 2.0,
+     "n": 1
     },
     {
-     "point": 3.0,
-     "over": 2.0,
-     "under": 1.87,
-     "n": 3
+     "point": 2.5,
+     "over": 1.6,
+     "under": 2.2,
+     "n": 10
     }
    ]
   },
@@ -97,9 +35,9 @@
    "away": "FSV Mainz 05",
    "n_books": 10,
    "h2h": {
-    "home": 1.665,
-    "draw": 4.175,
-    "away": 4.345
+    "home": 1.62,
+    "draw": 4.225,
+    "away": 4.49
    },
    "totals": [
     {
@@ -110,14 +48,14 @@
     },
     {
      "point": 3.25,
-     "over": 2.07,
-     "under": 1.78,
+     "over": 2.06,
+     "under": 1.79,
      "n": 1
     },
     {
      "point": 3.5,
      "over": 2.31,
-     "under": 1.63,
+     "under": 1.65,
      "n": 3
     }
    ]
@@ -129,8 +67,8 @@
    "n_books": 11,
    "h2h": {
     "home": 3.0,
-    "draw": 3.5,
-    "away": 2.25
+    "draw": 3.45,
+    "away": 2.28
    },
    "totals": [
     {
@@ -160,14 +98,14 @@
    "n_books": 10,
    "h2h": {
     "home": 1.785,
-    "draw": 4.225,
-    "away": 3.5
+    "draw": 4.45,
+    "away": 3.475
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.315,
-     "under": 3.425,
+     "over": 1.305,
+     "under": 3.48,
      "n": 2
     },
     {
@@ -191,14 +129,14 @@
    "n_books": 11,
    "h2h": {
     "home": 1.55,
-    "draw": 4.5,
-    "away": 4.9
+    "draw": 4.45,
+    "away": 4.99
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.445,
-     "under": 2.77,
+     "over": 1.415,
+     "under": 2.88,
      "n": 2
     },
     {
@@ -271,15 +209,15 @@
    "away": "Bayern Munich",
    "n_books": 10,
    "h2h": {
-    "home": 7.62,
+    "home": 7.605,
     "draw": 6.05,
     "away": 1.28
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.265,
-     "under": 3.825,
+     "over": 1.25,
+     "under": 3.945,
      "n": 2
     },
     {
@@ -290,8 +228,8 @@
     },
     {
      "point": 3.75,
-     "over": 1.82,
-     "under": 2.03,
+     "over": 1.83,
+     "under": 2.01,
      "n": 1
     }
    ]
@@ -302,21 +240,21 @@
    "away": "Union Berlin",
    "n_books": 11,
    "h2h": {
-    "home": 1.6,
-    "draw": 4.4,
-    "away": 4.7
+    "home": 1.52,
+    "draw": 4.6,
+    "away": 5.0
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.55,
-     "under": 2.465,
+     "over": 1.51,
+     "under": 2.54,
      "n": 2
     },
     {
      "point": 3.0,
-     "over": 1.85,
-     "under": 1.98,
+     "over": 1.82,
+     "under": 2.02,
      "n": 1
     },
     {
