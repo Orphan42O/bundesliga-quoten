@@ -1,43 +1,18 @@
 {
- "generated": "2026-12-20T19:09:38Z",
+ "generated": "2026-12-21T12:46:42Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
- "n_matches": 10,
+ "n_matches": 18,
  "matches": [
-  {
-   "commence": "2026-12-20T18:30:00Z",
-   "home": "FC Schalke 04",
-   "away": "Borussia Monchengladbach",
-   "n_books": 18,
-   "h2h": {
-    "home": 1.545,
-    "draw": 3.65,
-    "away": 5.75
-   },
-   "totals": [
-    {
-     "point": 2.0,
-     "over": 1.88,
-     "under": 2.0,
-     "n": 1
-    },
-    {
-     "point": 2.5,
-     "over": 1.6,
-     "under": 2.2,
-     "n": 10
-    }
-   ]
-  },
   {
    "commence": "2027-01-08T19:30:00Z",
    "home": "Borussia Dortmund",
    "away": "FSV Mainz 05",
-   "n_books": 10,
+   "n_books": 11,
    "h2h": {
-    "home": 1.62,
-    "draw": 4.225,
-    "away": 4.49
+    "home": 1.65,
+    "draw": 4.25,
+    "away": 4.5
    },
    "totals": [
     {
@@ -45,6 +20,12 @@
      "over": 1.51,
      "under": 2.54,
      "n": 2
+    },
+    {
+     "point": 3.0,
+     "over": 1.76,
+     "under": 2.03,
+     "n": 1
     },
     {
      "point": 3.25,
@@ -64,18 +45,18 @@
    "commence": "2027-01-09T14:30:00Z",
    "home": "1. FC Köln",
    "away": "SC Freiburg",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
     "home": 3.0,
-    "draw": 3.45,
-    "away": 2.28
+    "draw": 3.485,
+    "away": 2.265
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.735,
+     "over": 1.72,
      "under": 2.12,
-     "n": 4
+     "n": 5
     },
     {
      "point": 2.75,
@@ -95,11 +76,11 @@
    "commence": "2027-01-09T14:30:00Z",
    "home": "VfB Stuttgart",
    "away": "Augsburg",
-   "n_books": 10,
+   "n_books": 11,
    "h2h": {
-    "home": 1.785,
-    "draw": 4.45,
-    "away": 3.475
+    "home": 1.8,
+    "draw": 4.3,
+    "away": 3.6
    },
    "totals": [
     {
@@ -110,9 +91,9 @@
     },
     {
      "point": 3.5,
-     "over": 1.81,
-     "under": 2.02,
-     "n": 3
+     "over": 1.795,
+     "under": 2.015,
+     "n": 4
     },
     {
      "point": 3.75,
@@ -126,17 +107,17 @@
    "commence": "2027-01-09T14:30:00Z",
    "home": "Eintracht Frankfurt",
    "away": "FC Schalke 04",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
     "home": 1.55,
-    "draw": 4.45,
-    "away": 4.99
+    "draw": 4.5,
+    "away": 4.995
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.415,
-     "under": 2.88,
+     "over": 1.445,
+     "under": 2.77,
      "n": 2
     },
     {
@@ -147,9 +128,9 @@
     },
     {
      "point": 3.5,
-     "over": 2.15,
-     "under": 1.75,
-     "n": 3
+     "over": 2.105,
+     "under": 1.755,
+     "n": 4
     }
    ]
   },
@@ -157,9 +138,9 @@
    "commence": "2027-01-09T14:30:00Z",
    "home": "TSG Hoffenheim",
    "away": "Elversberg",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
-    "home": 1.65,
+    "home": 1.66,
     "draw": 4.5,
     "away": 4.2
    },
@@ -172,9 +153,9 @@
     },
     {
      "point": 3.5,
-     "over": 1.825,
+     "over": 1.82,
      "under": 2.01,
-     "n": 4
+     "n": 5
     }
    ]
   },
@@ -182,24 +163,24 @@
    "commence": "2027-01-09T14:30:00Z",
    "home": "SC Paderborn",
    "away": "RB Leipzig",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
-    "home": 4.9,
-    "draw": 4.7,
+    "home": 4.975,
+    "draw": 4.75,
     "away": 1.52
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.315,
-     "under": 3.425,
+     "over": 1.305,
+     "under": 3.48,
      "n": 2
     },
     {
      "point": 3.5,
-     "over": 1.785,
-     "under": 2.065,
-     "n": 4
+     "over": 1.78,
+     "under": 2.05,
+     "n": 5
     }
    ]
   },
@@ -207,17 +188,17 @@
    "commence": "2027-01-09T17:30:00Z",
    "home": "Borussia Monchengladbach",
    "away": "Bayern Munich",
-   "n_books": 10,
+   "n_books": 11,
    "h2h": {
-    "home": 7.605,
-    "draw": 6.05,
-    "away": 1.28
+    "home": 7.71,
+    "draw": 6.0,
+    "away": 1.29
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.25,
-     "under": 3.945,
+     "over": 1.265,
+     "under": 3.825,
      "n": 2
     },
     {
@@ -231,6 +212,12 @@
      "over": 1.83,
      "under": 2.01,
      "n": 1
+    },
+    {
+     "point": 4.0,
+     "over": 2.06,
+     "under": 1.74,
+     "n": 1
     }
    ]
   },
@@ -238,10 +225,10 @@
    "commence": "2027-01-10T14:30:00Z",
    "home": "Werder Bremen",
    "away": "Union Berlin",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
-    "home": 1.52,
-    "draw": 4.6,
+    "home": 1.535,
+    "draw": 4.55,
     "away": 5.0
    },
    "totals": [
@@ -253,9 +240,9 @@
     },
     {
      "point": 3.0,
-     "over": 1.82,
-     "under": 2.02,
-     "n": 1
+     "over": 1.81,
+     "under": 2.0,
+     "n": 2
     },
     {
      "point": 3.5,
@@ -269,11 +256,11 @@
    "commence": "2027-01-10T16:30:00Z",
    "home": "Hamburger SV",
    "away": "Bayer Leverkusen",
-   "n_books": 11,
+   "n_books": 12,
    "h2h": {
-    "home": 5.64,
-    "draw": 4.75,
-    "away": 1.47
+    "home": 5.975,
+    "draw": 4.95,
+    "away": 1.45
    },
    "totals": [
     {
@@ -284,9 +271,258 @@
     },
     {
      "point": 3.5,
-     "over": 1.925,
-     "under": 1.905,
+     "over": 1.91,
+     "under": 1.91,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-12T17:30:00Z",
+   "home": "RB Leipzig",
+   "away": "VfB Stuttgart",
+   "n_books": 9,
+   "h2h": {
+    "home": 1.65,
+    "draw": 4.7,
+    "away": 4.01
+   },
+   "totals": [
+    {
+     "point": 3.5,
+     "over": 1.65,
+     "under": 2.3,
+     "n": 3
+    },
+    {
+     "point": 4.0,
+     "over": 1.97,
+     "under": 1.84,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-12T19:30:00Z",
+   "home": "1. FC Köln",
+   "away": "Borussia Dortmund",
+   "n_books": 10,
+   "h2h": {
+    "home": 3.425,
+    "draw": 3.95,
+    "away": 1.915
+   },
+   "totals": [
+    {
+     "point": 3.25,
+     "over": 1.94,
+     "under": 1.89,
+     "n": 1
+    },
+    {
+     "point": 3.5,
+     "over": 2.125,
+     "under": 1.715,
      "n": 4
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-12T19:30:00Z",
+   "home": "Augsburg",
+   "away": "Borussia Monchengladbach",
+   "n_books": 10,
+   "h2h": {
+    "home": 1.7,
+    "draw": 4.22,
+    "away": 4.02
+   },
+   "totals": [
+    {
+     "point": 3.25,
+     "over": 1.76,
+     "under": 2.1,
+     "n": 1
+    },
+    {
+     "point": 3.5,
+     "over": 1.92,
+     "under": 1.88,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-12T19:30:00Z",
+   "home": "FSV Mainz 05",
+   "away": "TSG Hoffenheim",
+   "n_books": 10,
+   "h2h": {
+    "home": 2.525,
+    "draw": 3.675,
+    "away": 2.49
+   },
+   "totals": [
+    {
+     "point": 3.0,
+     "over": 1.68,
+     "under": 2.15,
+     "n": 1
+    },
+    {
+     "point": 3.25,
+     "over": 2.01,
+     "under": 1.83,
+     "n": 1
+    },
+    {
+     "point": 3.5,
+     "over": 2.2,
+     "under": 1.69,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-13T17:30:00Z",
+   "home": "Elversberg",
+   "away": "Eintracht Frankfurt",
+   "n_books": 10,
+   "h2h": {
+    "home": 2.52,
+    "draw": 3.875,
+    "away": 2.44
+   },
+   "totals": [
+    {
+     "point": 3.5,
+     "over": 1.93,
+     "under": 1.89,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-13T19:30:00Z",
+   "home": "Bayern Munich",
+   "away": "Bayer Leverkusen",
+   "n_books": 9,
+   "h2h": {
+    "home": 1.62,
+    "draw": 4.7,
+    "away": 4.11
+   },
+   "totals": [
+    {
+     "point": 3.5,
+     "over": 1.68,
+     "under": 2.21,
+     "n": 3
+    },
+    {
+     "point": 4.0,
+     "over": 2.025,
+     "under": 1.795,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-13T19:30:00Z",
+   "home": "SC Freiburg",
+   "away": "Hamburger SV",
+   "n_books": 10,
+   "h2h": {
+    "home": 1.4,
+    "draw": 4.8,
+    "away": 6.875
+   },
+   "totals": [
+    {
+     "point": 2.5,
+     "over": 1.625,
+     "under": 2.415,
+     "n": 2
+    },
+    {
+     "point": 3.0,
+     "over": 1.92,
+     "under": 1.88,
+     "n": 2
+    },
+    {
+     "point": 3.5,
+     "over": 2.3,
+     "under": 1.55,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-13T19:30:00Z",
+   "home": "Union Berlin",
+   "away": "SC Paderborn",
+   "n_books": 10,
+   "h2h": {
+    "home": 2.445,
+    "draw": 3.525,
+    "away": 2.675
+   },
+   "totals": [
+    {
+     "point": 2.5,
+     "over": 1.635,
+     "under": 2.325,
+     "n": 2
+    },
+    {
+     "point": 2.75,
+     "over": 1.8,
+     "under": 2.05,
+     "n": 1
+    },
+    {
+     "point": 3.0,
+     "over": 1.93,
+     "under": 1.85,
+     "n": 1
+    },
+    {
+     "point": 3.5,
+     "over": 2.51,
+     "under": 1.54,
+     "n": 1
+    }
+   ]
+  },
+  {
+   "commence": "2027-01-14T19:30:00Z",
+   "home": "FC Schalke 04",
+   "away": "Werder Bremen",
+   "n_books": 10,
+   "h2h": {
+    "home": 2.415,
+    "draw": 3.575,
+    "away": 2.665
+   },
+   "totals": [
+    {
+     "point": 2.5,
+     "over": 1.625,
+     "under": 2.415,
+     "n": 2
+    },
+    {
+     "point": 3.0,
+     "over": 1.895,
+     "under": 1.91,
+     "n": 2
+    },
+    {
+     "point": 3.5,
+     "over": 2.3,
+     "under": 1.55,
+     "n": 1
     }
    ]
   }
