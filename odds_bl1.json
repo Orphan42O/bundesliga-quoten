@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:27:44Z",
+ "generated": "2026-12-26T11:31:01Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
  "n_matches": 18,
@@ -48,7 +48,7 @@
    "n_books": 19,
    "h2h": {
     "home": 3.0,
-    "draw": 3.52,
+    "draw": 3.58,
     "away": 2.24
    },
    "totals": [
@@ -264,7 +264,7 @@
    "away": "Bayer Leverkusen",
    "n_books": 19,
    "h2h": {
-    "home": 5.9,
+    "home": 5.92,
     "draw": 4.95,
     "away": 1.44
    },
@@ -296,20 +296,20 @@
    "totals": [
     {
      "point": 3.5,
-     "over": 1.61,
+     "over": 1.585,
      "under": 2.25,
      "n": 4
     },
     {
      "point": 4.0,
-     "over": 1.82,
-     "under": 1.995,
+     "over": 1.795,
+     "under": 2.02,
      "n": 2
     },
     {
      "point": 4.5,
-     "over": 2.34,
-     "under": 1.615,
+     "over": 2.29,
+     "under": 1.64,
      "n": 2
     }
    ]
@@ -320,8 +320,8 @@
    "away": "Borussia Dortmund",
    "n_books": 13,
    "h2h": {
-    "home": 3.3,
-    "draw": 4.0,
+    "home": 3.4,
+    "draw": 3.95,
     "away": 1.92
    },
    "totals": [
