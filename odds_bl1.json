@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:31:01Z",
+ "generated": "2026-12-26T19:19:17Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
  "n_matches": 18,
@@ -48,7 +48,7 @@
    "n_books": 19,
    "h2h": {
     "home": 3.0,
-    "draw": 3.58,
+    "draw": 3.52,
     "away": 2.24
    },
    "totals": [
@@ -92,12 +92,12 @@
     {
      "point": 3.5,
      "over": 1.78,
-     "under": 1.985,
+     "under": 2.0,
      "n": 8
     },
     {
      "point": 3.75,
-     "over": 2.01,
+     "over": 2.02,
      "under": 1.83,
      "n": 1
     }
@@ -321,7 +321,7 @@
    "n_books": 13,
    "h2h": {
     "home": 3.4,
-    "draw": 3.95,
+    "draw": 4.0,
     "away": 1.92
    },
    "totals": [
@@ -340,7 +340,7 @@
     {
      "point": 3.5,
      "over": 2.23,
-     "under": 1.64,
+     "under": 1.63,
      "n": 6
     }
    ]
@@ -358,7 +358,7 @@
    "totals": [
     {
      "point": 3.5,
-     "over": 1.87,
+     "over": 1.9,
      "under": 1.905,
      "n": 8
     }
@@ -389,7 +389,7 @@
     },
     {
      "point": 3.5,
-     "over": 2.12,
+     "over": 2.16,
      "under": 1.68,
      "n": 6
     }
@@ -408,7 +408,7 @@
    "totals": [
     {
      "point": 3.5,
-     "over": 1.895,
+     "over": 1.905,
      "under": 1.87,
      "n": 8
     }
@@ -477,8 +477,8 @@
    "n_books": 13,
    "h2h": {
     "home": 2.32,
-    "draw": 3.7,
-    "away": 2.7
+    "draw": 3.69,
+    "away": 2.72
    },
    "totals": [
     {
@@ -495,8 +495,8 @@
     },
     {
      "point": 3.0,
-     "over": 2.01,
-     "under": 1.78,
+     "over": 2.03,
+     "under": 1.76,
      "n": 1
     },
     {
