@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:19:17Z",
+ "generated": "2026-12-27T11:39:28Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
  "n_matches": 18,
@@ -35,8 +35,8 @@
     },
     {
      "point": 3.5,
-     "over": 2.18,
-     "under": 1.65,
+     "over": 2.19,
+     "under": 1.63,
      "n": 7
     }
    ]
@@ -48,7 +48,7 @@
    "n_books": 19,
    "h2h": {
     "home": 3.0,
-    "draw": 3.52,
+    "draw": 3.58,
     "away": 2.24
    },
    "totals": [
@@ -78,7 +78,7 @@
    "away": "Augsburg",
    "n_books": 19,
    "h2h": {
-    "home": 1.82,
+    "home": 1.83,
     "draw": 4.4,
     "away": 3.5
    },
@@ -110,7 +110,7 @@
    "n_books": 19,
    "h2h": {
     "home": 1.57,
-    "draw": 4.4,
+    "draw": 4.5,
     "away": 4.9
    },
    "totals": [
@@ -197,7 +197,7 @@
    "n_books": 19,
    "h2h": {
     "home": 7.5,
-    "draw": 6.0,
+    "draw": 6.1,
     "away": 1.31
    },
    "totals": [
@@ -264,7 +264,7 @@
    "away": "Bayer Leverkusen",
    "n_books": 19,
    "h2h": {
-    "home": 5.92,
+    "home": 5.93,
     "draw": 4.95,
     "away": 1.44
    },
@@ -320,9 +320,9 @@
    "away": "Borussia Dortmund",
    "n_books": 13,
    "h2h": {
-    "home": 3.4,
-    "draw": 4.0,
-    "away": 1.92
+    "home": 3.3,
+    "draw": 3.9,
+    "away": 1.97
    },
    "totals": [
     {
@@ -339,8 +339,8 @@
     },
     {
      "point": 3.5,
-     "over": 2.23,
-     "under": 1.63,
+     "over": 2.25,
+     "under": 1.62,
      "n": 6
     }
    ]
@@ -371,7 +371,7 @@
    "n_books": 13,
    "h2h": {
     "home": 2.48,
-    "draw": 3.7,
+    "draw": 3.75,
     "away": 2.52
    },
    "totals": [
@@ -389,7 +389,7 @@
     },
     {
      "point": 3.5,
-     "over": 2.16,
+     "over": 2.135,
      "under": 1.68,
      "n": 6
     }
@@ -402,7 +402,7 @@
    "n_books": 13,
    "h2h": {
     "home": 2.48,
-    "draw": 3.9,
+    "draw": 3.85,
     "away": 2.45
    },
    "totals": [
@@ -420,9 +420,9 @@
    "away": "Bayer Leverkusen",
    "n_books": 12,
    "h2h": {
-    "home": 1.625,
+    "home": 1.65,
     "draw": 4.775,
-    "away": 4.125
+    "away": 4.1
    },
    "totals": [
     {
@@ -433,8 +433,8 @@
     },
     {
      "point": 4.0,
-     "over": 1.995,
-     "under": 1.82,
+     "over": 2.0,
+     "under": 1.815,
      "n": 2
     }
    ]
@@ -477,7 +477,7 @@
    "n_books": 13,
    "h2h": {
     "home": 2.32,
-    "draw": 3.69,
+    "draw": 3.6,
     "away": 2.72
    },
    "totals": [
