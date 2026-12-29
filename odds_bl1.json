@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:07:35Z",
+ "generated": "2026-12-29T13:23:48Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
  "n_matches": 18,
@@ -12,13 +12,13 @@
    "h2h": {
     "home": 1.63,
     "draw": 4.33,
-    "away": 4.6
+    "away": 4.575
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.5,
-     "under": 2.52,
+     "over": 1.51,
+     "under": 2.54,
      "n": 2
     },
     {
@@ -55,7 +55,7 @@
     {
      "point": 2.5,
      "over": 1.7,
-     "under": 2.085,
+     "under": 2.105,
      "n": 10
     },
     {
@@ -78,15 +78,15 @@
    "away": "Augsburg",
    "n_books": 20,
    "h2h": {
-    "home": 1.825,
+    "home": 1.83,
     "draw": 4.4,
-    "away": 3.4
+    "away": 3.45
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.31,
-     "under": 3.35,
+     "over": 1.315,
+     "under": 3.385,
      "n": 2
     },
     {
@@ -116,8 +116,8 @@
    "totals": [
     {
      "point": 2.5,
-     "over": 1.43,
-     "under": 2.78,
+     "over": 1.435,
+     "under": 2.805,
      "n": 2
     },
     {
@@ -141,14 +141,14 @@
    "n_books": 20,
    "h2h": {
     "home": 1.645,
-    "draw": 4.55,
-    "away": 4.25
+    "draw": 4.6,
+    "away": 4.2
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.3,
-     "under": 3.45,
+     "over": 1.305,
+     "under": 3.48,
      "n": 2
     },
     {
@@ -165,15 +165,15 @@
    "away": "RB Leipzig",
    "n_books": 20,
    "h2h": {
-    "home": 5.65,
+    "home": 5.55,
     "draw": 5.1,
     "away": 1.45
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.29,
-     "under": 3.5,
+     "over": 1.295,
+     "under": 3.535,
      "n": 2
     },
     {
@@ -203,8 +203,8 @@
    "totals": [
     {
      "point": 2.5,
-     "over": 1.27,
-     "under": 3.65,
+     "over": 1.275,
+     "under": 3.685,
      "n": 2
     },
     {
@@ -240,8 +240,8 @@
    "totals": [
     {
      "point": 2.5,
-     "over": 1.5,
-     "under": 2.48,
+     "over": 1.515,
+     "under": 2.51,
      "n": 2
     },
     {
@@ -271,8 +271,8 @@
    "totals": [
     {
      "point": 2.5,
-     "over": 1.36,
-     "under": 3.1,
+     "over": 1.365,
+     "under": 3.125,
      "n": 2
     },
     {
@@ -322,7 +322,7 @@
    "h2h": {
     "home": 3.275,
     "draw": 3.945,
-    "away": 1.99
+    "away": 2.0
    },
    "totals": [
     {
@@ -370,9 +370,9 @@
    "away": "TSG Hoffenheim",
    "n_books": 14,
    "h2h": {
-    "home": 2.5,
+    "home": 2.525,
     "draw": 3.725,
-    "away": 2.5
+    "away": 2.425
    },
    "totals": [
     {
@@ -476,8 +476,8 @@
    "away": "SC Paderborn",
    "n_books": 14,
    "h2h": {
-    "home": 2.34,
-    "draw": 3.695,
+    "home": 2.355,
+    "draw": 3.67,
     "away": 2.7
    },
    "totals": [
@@ -513,7 +513,7 @@
    "away": "Werder Bremen",
    "n_books": 14,
    "h2h": {
-    "home": 2.52,
+    "home": 2.525,
     "draw": 3.605,
     "away": 2.575
    },
