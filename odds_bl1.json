@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:28:35Z",
+ "generated": "2027-01-01T21:38:19Z",
  "sport": "soccer_germany_bundesliga",
  "source": "the-odds-api.com - Konsens (Median) mehrerer Buchmacher",
  "n_matches": 18,
@@ -11,7 +11,7 @@
    "n_books": 20,
    "h2h": {
     "home": 1.645,
-    "draw": 4.3,
+    "draw": 4.315,
     "away": 4.5
    },
    "totals": [
@@ -48,14 +48,14 @@
    "n_books": 20,
    "h2h": {
     "home": 3.0,
-    "draw": 3.59,
-    "away": 2.22
+    "draw": 3.565,
+    "away": 2.215
    },
    "totals": [
     {
      "point": 2.5,
-     "over": 1.7,
-     "under": 2.105,
+     "over": 1.705,
+     "under": 2.095,
      "n": 10
     },
     {
@@ -80,7 +80,7 @@
    "h2h": {
     "home": 1.825,
     "draw": 4.45,
-    "away": 3.45
+    "away": 3.465
    },
    "totals": [
     {
@@ -128,7 +128,7 @@
     },
     {
      "point": 3.5,
-     "over": 2.04,
+     "over": 2.05,
      "under": 1.72,
      "n": 9
     }
@@ -196,8 +196,8 @@
    "away": "Bayern Munich",
    "n_books": 20,
    "h2h": {
-    "home": 7.35,
-    "draw": 6.05,
+    "home": 7.365,
+    "draw": 6.1,
     "away": 1.32
    },
    "totals": [
@@ -321,7 +321,7 @@
    "n_books": 14,
    "h2h": {
     "home": 3.22,
-    "draw": 3.92,
+    "draw": 3.9,
     "away": 2.0
    },
    "totals": [
@@ -340,7 +340,7 @@
     {
      "point": 3.5,
      "over": 2.25,
-     "under": 1.62,
+     "under": 1.61,
      "n": 7
     }
    ]
@@ -427,8 +427,8 @@
    "totals": [
     {
      "point": 3.5,
-     "over": 1.68,
-     "under": 2.14,
+     "over": 1.67,
+     "under": 2.15,
      "n": 7
     },
     {
@@ -515,7 +515,7 @@
    "h2h": {
     "home": 2.525,
     "draw": 3.605,
-    "away": 2.575
+    "away": 2.6
    },
    "totals": [
     {
